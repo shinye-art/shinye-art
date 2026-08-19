@@ -1,3 +1,4 @@
+![Shen Ye Artwork](https://raw.githubusercontent.com/shinye-art/Shinye/main/shinye_artwork_azurlane_fanart.png)
 ## Hi there 👋
 
 <!--
