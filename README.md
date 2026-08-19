@@ -1,6 +1,7 @@
 ![Shen Ye Artwork](https://raw.githubusercontent.com/shinye-art/Shinye/main/shinye_artwork_azurlane_fanart.png)
-## Hi there 👋
-
+# Shinye (神烨) | Game Developer & Illustrator |  “Creator of Human Echoes.”
+Pixiv ：https://www.pixiv.net/users/39790495
+Steam ：https://store.steampowered.com/app/4985610/_/
 <!--
 **shinye-art/shinye-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
